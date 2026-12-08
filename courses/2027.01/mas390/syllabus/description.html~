@@ -1,15 +1,16 @@
 <h3>Course Description</h3>
 
-This course introduces the fundamentals of statistical data
-analysis. Topics include basic probability; common statistical models;
-significance testing; regression modeling and working with high
-dimensional datasets. 
+This course begins with the basic vocabulary of discrete mathematics,
+and ends with deeper individual investigations into topics chosen to
+suit each student. Basic topics include: sets, relations, functions,
+logic, induction, and recursion; fundamental data structures such as
+trees, graphs, and digraphs; and fundamental facts about groups and
+group actions. Individual topics may include generating functions,
+theory of computation, or applications to problems in data networks.
 
 <pre>
-  Prerequisites: MAS 161 OR MAS 111
+  Prerequisites: MAS 202 or permission of the instructor
   
   Credit Hours: 3
-
-  Fulfills requirement: Quantitative Reasoning.  
 </pre>
 
